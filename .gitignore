@@ -1,0 +1,20 @@
+# Rails API ignores
+api/log/*
+api/tmp/*
+api/config/master.key
+api/storage/*
+api/vendor/bundle
+api/.bundle
+api/.env*
+
+# React Client ignores
+client/node_modules/
+client/build/
+client/.env*
+client/.eslintcache
+
+# General
+.DS_Store
+*.log
+.vscode/
+.idea/
